@@ -1,5 +1,7 @@
 # AppStarter 3.5 — PP4MNK Edition
 
+![Total Downloads](https://img.shields.io/github/downloads/pp4mnk/AppStarter-pp4mnk/total?style=for-the-badge&color=0078D7)
+
 **Lightweight, customizable Linux application launcher / Lanzador de aplicaciones Linux ligero y personalizable**
 
 [English](#english) · [Español](#español)
