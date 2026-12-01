@@ -1,0 +1,21 @@
+AppStarter 3.5 PP4MNK — HELP / AYUDA
+
+ENGLISH
+Click an application to launch it and minimize AppStarter. Restore it from the taskbar. New application windows are centered when their process can be identified (wmctrl and xwininfo required; xdotool recommended for minimizing). Existing windows, detached processes and some portable browsers may retain their own placement.
+
+Icons: /usr/share/appstarter/icons/
+Replace the corresponding PNG, e.g. firefox.png, with your own transparent 32 x 32 PNG. Restart AppStarter. For an icon that survives package upgrades, save it in a personal folder and specify its absolute path using Edit shortcuts.
+Configuration: ~/.config/appstarter/shortcuts.conf (created by Edit shortcuts). Default: /root/my-applications/bin/AppStarter.conf
+Format: Name|Icon path or name|Command;Alternative command
+Example: Firefox|/root/my-icons/firefox.png|firefox
+Save the file and close the editor. Applications are sorted automatically. Keep 42 entries for the original grid. Use simple arguments without shell quoting. @URL opens the default browser.
+
+ESPAÑOL
+Pulsa una aplicación para abrirla y minimizar AppStarter. Recupéralo desde la barra de tareas. Las ventanas nuevas se centran cuando se identifica su proceso (requiere wmctrl y xwininfo; xdotool recomendado para minimizar). Las ventanas existentes, procesos independientes y algunos navegadores portables pueden conservar su posición propia.
+
+Iconos: /usr/share/appstarter/icons/
+Sustituye el PNG correspondiente, por ejemplo firefox.png, por otro PNG transparente de 32 x 32 píxeles. Reinicia AppStarter. Para conservar un icono tras actualizar el paquete, guárdalo en una carpeta personal e indica su ruta absoluta mediante Edit shortcuts.
+Configuración: ~/.config/appstarter/shortcuts.conf (se crea con Edit shortcuts). Original: /root/my-applications/bin/AppStarter.conf
+Formato: Nombre|Ruta o nombre del icono|Comando;Comando alternativo
+Ejemplo: Firefox|/root/my-icons/firefox.png|firefox
+Guarda el archivo y cierra el editor. Los programas se ordenan automáticamente. Mantén 42 entradas para conservar la cuadrícula. Utiliza argumentos sencillos sin comillas de shell. @URL abre el navegador predeterminado.
